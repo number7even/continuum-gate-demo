@@ -34,7 +34,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: number7even/continuum-gate-action@main
+      - uses: number7even/continuum-gate-action@v1
         with:
           ignore-checks: |
             verification gate
