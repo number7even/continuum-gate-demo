@@ -1,0 +1,9 @@
+{
+  "name": "continuum-gate-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A small sample repository that runs the CONTINUUM Verification Gate on its pull requests.",
+  "scripts": { "test": "node --test" },
+  "license": "Apache-2.0"
+}
